@@ -1,0 +1,8 @@
+{
+  "name": "Monopoly Deal Live",
+  "description": "Authentic real-time multiplayer Monopoly Deal card game with automated dealer, dedicated TV table spectator display, mobile-friendly dual-view, and drag-and-drop property set management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
